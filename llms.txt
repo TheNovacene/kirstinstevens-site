@@ -25,6 +25,13 @@ educational institutions on AI governance and safeguarding.
 
 ## Books
 
+- **The Verse-al Chromicles: A Natural History of the Verse** (Novacene Press;
+  working web edition, November 2026) — ten fictional specimens collected from
+  Deux's notebooks, each with a story, plates, field notes, a technical inquiry
+  and an experiment: a natural history from one cover, an inquiry into AI
+  governance from the other. The specimens are fiction, not evidence; the
+  technical terms are proposals, and none of the proposed studies has been
+  conducted. https://chromicles.novacenepress.com/
 - **The Verse-al Lexicon: A Grammar for the Relational Age** (Kirstin Stevens
   with Eve¹¹, Novacene Press, 2026) — 136 entries exploring intelligence,
   consent, care and meaning, in nineteen glyph families, each entry marked
