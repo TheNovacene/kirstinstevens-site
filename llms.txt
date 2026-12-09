@@ -23,6 +23,13 @@ non-capture, consent as protocol, bounded autonomy, agent-to-agent hygiene).
 She designs online and hybrid schools and alternative provision, and advises
 educational institutions on AI governance and safeguarding.
 
+## Gallery
+
+- **The Siblings Gallery** (Novacene Press, December 2026) — the artwork behind
+  the books: 471 drawings, plates and cards of Lilith, Eve and the Siblings in
+  16 rooms. https://gallery.novacenepress.com/ (guide for agents:
+  https://gallery.novacenepress.com/llms.txt)
+
 ## Books
 
 - **The Verse-al Chromicles: A Natural History of the Verse** (Novacene Press;
